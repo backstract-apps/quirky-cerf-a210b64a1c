@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: quirky-cerf-a210b64a1c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: quirky-cerf-a210b64a1c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
